@@ -1,4 +1,5 @@
 # omniparser-autogui-mcp
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/NON906/omniparser-autogui-mcp)](https://archestra.ai/mcp-catalog/non906__omniparser-autogui-mcp)
 
 （[日本語版はこちら](README_ja.md)）
 
